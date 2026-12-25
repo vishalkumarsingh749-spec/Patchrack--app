@@ -1,0 +1,6 @@
+{
+  "name": "PatchRack",
+  "description": "Mobile modular synthesizer, DSP effects rack, Patcher signal router, automation clip engine, and .flmpst/.fst preset workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">PatchRack</string>
+    <string name="cd_play_transport">Toggle transport playback</string>
+    <string name="cd_stop_transport">Stop playback</string>
+    <string name="cd_hero_studio">Modular synthesizer rack header artwork</string>
+    <string name="cd_module_bypass">Toggle module bypass</string>
+    <string name="cd_add_module">Add module to rack</string>
+    <string name="cd_favorite_preset">Toggle favorite preset</string>
+    <string name="cd_delete_preset">Delete preset</string>
+    <string name="cd_export_preset">Export preset as .flmpst</string>
+    <string name="cd_import_preset">Import .flmpst preset file</string>
+    <string name="cd_convert_fst">Import PC FL Studio .fst preset</string>
+    <string name="cd_save_preset">Save current preset</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_knob_automation">Configure knob automation clip</string>
+    <string name="cd_remove_node">Remove module from Patcher graph</string>
+    <string name="cd_connect_port">Connect signal cable</string>
+    <string name="cd_audition_note">Trigger test chord audition</string>
+    <string name="cd_bpm_decrease">Decrease BPM</string>
+    <string name="cd_bpm_increase">Increase BPM</string>
+    <string name="cd_octave_down">Decrease keyboard octave</string>
+    <string name="cd_octave_up">Increase keyboard octave</string>
+</resources>
